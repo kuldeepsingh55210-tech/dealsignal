@@ -1,0 +1,16 @@
+{
+  "name": "dealsignal-backend",
+  "version": "1.0.0",
+  "description": "WhatsApp Automation Backend for DealSignal",
+  "main": "whatsapp.js",
+  "scripts": {
+    "start": "node whatsapp.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.21",
+    "express": "^4.22.1",
+    "pino": "^9.14.0",
+    "qrcode-terminal": "^0.12.0",
+    "socket.io": "^4.8.3"
+  }
+}

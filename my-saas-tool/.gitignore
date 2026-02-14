@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Session & Auth Data
+auth_info_baileys/
+auth_info/
+sessions/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Build Artifacts
+client/dist/
+client/build/
